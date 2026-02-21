@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">ร้านซักรีด</string>
+    <string name="app_title">คำนวณราคาซักรีด</string>
+    <string name="customer_name">ชื่อลูกค้า</string>
+    <string name="weight_kg">น้ำหนัก (กก.)</string>
+    <string name="piece_count">จำนวนชิ้นผ้า</string>
+    <string name="normal_wash">ซักปกติ</string>
+    <string name="dry_clean">ซักแห้ง</string>
+    <string name="calculate_price">คำนวณราคา</string>
+    <string name="save_data">บันทึกข้อมูล</string>
+    <string name="toggle_language">TH / EN</string>
+    <string name="exit_app">ออกจากแอป</string>
+    <string name="result_placeholder">ผลลัพธ์จะแสดงที่นี่</string>
+    <string name="shake_hint">เขย่าโทรศัพท์เพื่อล้างข้อมูลทั้งหมด</string>
+    <string name="student_info">6704101333 ธนวัต โวโลชึ่น</string>
+    <string name="invalid_input">กรุณากรอกข้อมูลให้ครบและถูกต้อง</string>
+    <string name="calculate_result">ลูกค้า: %1$s\nน้ำหนัก: %2$.2f กก.\nเรต: %3$.2f บาท/กก.\nรวม: %4$.2f บาท\nจำนวนชิ้น: %5$d\n%6$s</string>
+    <string name="piece_item">ชิ้นที่ %1$d</string>
+    <string name="saved_income">บันทึกแล้ว ยอดรายได้วันนี้: %.2f บาท</string>
+    <string name="shake_cleared">ล้างข้อมูลทั้งหมดด้วยการเขย่าแล้ว</string>
+    <string name="receipt_title">สรุปใบเสร็จ</string>
+    <string name="receipt_result">ลูกค้า: %1$s\nประเภท: %2$s\nน้ำหนัก: %3$.2f กก.\nจำนวนชิ้น: %4$d\nเรต: %5$.2f บาท/กก.\nรวม: %6$.2f บาท</string>
+    <string name="current_daily_income">ยอดรายได้วันนี้ปัจจุบัน: %.2f บาท</string>
+    <string name="back">ย้อนกลับ</string>
+</resources>

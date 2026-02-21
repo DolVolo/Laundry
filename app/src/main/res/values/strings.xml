@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Laundry</string>
+    <string name="app_title">Laundry Price Calculator</string>
+    <string name="customer_name">Customer name</string>
+    <string name="weight_kg">Weight (kg)</string>
+    <string name="piece_count">Clothes pieces</string>
+    <string name="normal_wash">Normal wash</string>
+    <string name="dry_clean">Dry clean</string>
+    <string name="calculate_price">Calculate Price</string>
+    <string name="save_data">Save Data</string>
+    <string name="toggle_language">TH / EN</string>
+    <string name="exit_app">Exit App</string>
+    <string name="result_placeholder">Result will appear here</string>
+    <string name="shake_hint">Shake phone to clear all inputs</string>
+    <string name="student_info">6704101333 ธนวัต โวโลชึ่น</string>
+    <string name="invalid_input">Please fill all fields correctly.</string>
+    <string name="calculate_result">Customer: %1$s\nWeight: %2$.2f kg\nRate: %3$.2f THB/kg\nTotal: %4$.2f THB\nPieces: %5$d\n%6$s</string>
+    <string name="piece_item">Item %1$d</string>
+    <string name="saved_income">Saved. Daily income: %.2f THB</string>
+    <string name="shake_cleared">All inputs cleared by shaking.</string>
+    <string name="receipt_title">Receipt Summary</string>
+    <string name="receipt_result">Customer: %1$s\nService: %2$s\nWeight: %3$.2f kg\nPieces: %4$d\nRate: %5$.2f THB/kg\nTotal: %6$.2f THB</string>
+    <string name="current_daily_income">Current daily income: %.2f THB</string>
+    <string name="back">Back</string>
+</resources>
